@@ -4,6 +4,7 @@ class Car:
         self.model=model
     def full_name(self):
         return f"{self.brand} {self.model}"
+    def get_brand()
 class Eletric(Car):
     def __init__(self,brand,model,battery_size):
         super().__init__(brand,model)
